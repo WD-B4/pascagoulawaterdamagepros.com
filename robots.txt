@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pascagoulawaterdamagepros.com/sitemap.xml
